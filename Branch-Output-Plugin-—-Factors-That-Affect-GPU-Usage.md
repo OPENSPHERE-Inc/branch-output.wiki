@@ -13,7 +13,7 @@ The GPU cost varies significantly depending on the **input mode** you select:
 
 ---
 
-## 1. Additional Video Pipeline per Filter — Independent Mix Mode
+## 1. Additional Video Pipeline per Filter — Independent Mix Mode (Impact: Very High)
 
 **In Independent mix mode, this is the single largest factor affecting GPU usage.**
 
@@ -30,7 +30,7 @@ Each Branch Output filter creates its own **independent video pipeline (mix)** i
 
 ---
 
-## 2. Filter Input Mode — Optimized Texture Reuse
+## 2. Filter Input Mode — Optimized Texture Reuse (Impact: Very Low)
 
 **Filter input mode has been optimized to significantly reduce GPU overhead.** In most cases it is **more efficient** than Independent mix mode, especially for complex sources or scenes.
 
