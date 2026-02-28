@@ -1,5 +1,3 @@
-# Branch Output プラグイン — GPU 使用率に影響する要因について
-
 このドキュメントでは、OBS Studio 用プラグイン **Branch Output** において、**ハードウェアエンコード（NVENC、QSV、AMF など）以外**で GPU 使用率を上昇させる可能性がある要因を説明します。
 
 ---
