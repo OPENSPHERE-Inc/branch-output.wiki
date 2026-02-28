@@ -1,5 +1,3 @@
-# Branch Output Plugin — Factors That Affect GPU Usage
-
 This document explains the elements within the **Branch Output** plugin for OBS Studio that may increase GPU usage, **aside from hardware-accelerated encoding** (e.g., NVENC, QSV, AMF).
 
 ---
